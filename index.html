@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>文明VI领袖分层</title>
+    <meta
+      name="description"
+      content="《席德·梅尔的文明VI》全领袖分层。把领袖拖进夯、顶级、人上人、NPC、拉完了，并导出图片。"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="chart">
+        <div class="chart-top">
+          <div>
+            <h1>文明VI领袖分层</h1>
+            <p class="sub">本体 + 全部资料片与领袖季票 · 每种形态单独一张</p>
+          </div>
+          <div class="actions no-export">
+            <button type="button" id="reset">重置</button>
+            <button type="button" id="export">导出图片</button>
+          </div>
+        </div>
+        <p id="hint" class="hint no-export">
+          拖拽卡片调整层级。触屏可先点选领袖，再点目标分层；点「领袖池」可放回。
+        </p>
+        <p id="status" class="status no-export" role="status"></p>
+
+        <div class="tiers" id="tiers">
+          <section class="tier" data-tier="hang">
+            <div class="tier-label" data-zone="hang">
+              <span class="tier-name">夯</span>
+              <span class="tier-count" data-count="hang">0</span>
+            </div>
+            <div class="drop" id="zone-hang" data-zone="hang"></div>
+          </section>
+          <section class="tier" data-tier="top">
+            <div class="tier-label" data-zone="top">
+              <span class="tier-name">顶级</span>
+              <span class="tier-count" data-count="top">0</span>
+            </div>
+            <div class="drop" id="zone-top" data-zone="top"></div>
+          </section>
+          <section class="tier" data-tier="elite">
+            <div class="tier-label" data-zone="elite">
+              <span class="tier-name">人上人</span>
+              <span class="tier-count" data-count="elite">0</span>
+            </div>
+            <div class="drop" id="zone-elite" data-zone="elite"></div>
+          </section>
+          <section class="tier" data-tier="npc">
+            <div class="tier-label" data-zone="npc">
+              <span class="tier-name">NPC</span>
+              <span class="tier-count" data-count="npc">0</span>
+            </div>
+            <div class="drop" id="zone-npc" data-zone="npc"></div>
+          </section>
+          <section class="tier" data-tier="done">
+            <div class="tier-label" data-zone="done">
+              <span class="tier-name">拉完了</span>
+              <span class="tier-count" data-count="done">0</span>
+            </div>
+            <div class="drop" id="zone-done" data-zone="done"></div>
+          </section>
+        </div>
+      </div>
+
+      <section class="pool-section" aria-labelledby="pool-heading">
+        <div class="pool-head">
+          <h2 id="pool-heading" data-zone="pool">领袖池 <span id="pool-count">0</span></h2>
+          <input id="search" class="search" type="search" placeholder="搜索名字或文明" autocomplete="off" />
+        </div>
+        <div class="pool" id="pool" data-zone="pool"></div>
+        <p id="no-match" class="no-match" hidden>没有找到这位领袖</p>
+        <p id="loading" class="loading">正在加载领袖…</p>
+      </section>
+
+      <footer>
+        <p>
+          粉丝向非官方工具，与 Firaxis Games、2K 无关。领袖头像与名称版权归 Firaxis Games 与 2K 所有。
+          《席德·梅尔的文明VI》是 Firaxis Games 与 2K 的商标。
+        </p>
+      </footer>
+    </div>
+
+    <script src="vendor/sortable.min.js"></script>
+    <script src="vendor/html-to-image.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

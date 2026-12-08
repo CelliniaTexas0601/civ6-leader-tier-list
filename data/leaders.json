@@ -1,0 +1,543 @@
+{
+  "leaders": [
+    {
+      "id": "sejong",
+      "name": "世宗大王",
+      "en": "Sejong",
+      "civ": "朝鲜",
+      "avatar": "assets/avatars/sejong.png"
+    },
+    {
+      "id": "abraham-lincoln",
+      "name": "亚伯拉罕·林肯",
+      "en": "Abraham Lincoln",
+      "civ": "美国",
+      "avatar": "assets/avatars/abraham-lincoln.png"
+    },
+    {
+      "id": "alexander",
+      "name": "亚历山大",
+      "en": "Alexander",
+      "civ": "马其顿",
+      "avatar": "assets/avatars/alexander.png"
+    },
+    {
+      "id": "elizabeth-i",
+      "name": "伊丽莎白一世",
+      "en": "Elizabeth I",
+      "civ": "英国",
+      "avatar": "assets/avatars/elizabeth-i.png"
+    },
+    {
+      "id": "pericles",
+      "name": "伯里克利",
+      "en": "Pericles",
+      "civ": "希腊",
+      "avatar": "assets/avatars/pericles.png"
+    },
+    {
+      "id": "pedro-ii",
+      "name": "佩德罗二世",
+      "en": "Pedro II",
+      "civ": "巴西",
+      "avatar": "assets/avatars/pedro-ii.png"
+    },
+    {
+      "id": "cleopatra-egyptian",
+      "name": "克利欧佩特拉（埃及）",
+      "en": "Cleopatra (Egyptian)",
+      "civ": "埃及",
+      "avatar": "assets/avatars/cleopatra-egyptian.png"
+    },
+    {
+      "id": "cleopatra-ptolemaic",
+      "name": "克利欧佩特拉（托勒密）",
+      "en": "Cleopatra (Ptolemaic)",
+      "civ": "埃及",
+      "avatar": "assets/avatars/cleopatra-ptolemaic.png"
+    },
+    {
+      "id": "kristina",
+      "name": "克里斯蒂娜",
+      "en": "Kristina",
+      "civ": "瑞典",
+      "avatar": "assets/avatars/kristina.png"
+    },
+    {
+      "id": "lady-six-sky",
+      "name": "六日夫人",
+      "en": "Lady Six Sky",
+      "civ": "玛雅",
+      "avatar": "assets/avatars/lady-six-sky.png"
+    },
+    {
+      "id": "catherine-magnificence",
+      "name": "凯瑟琳·德·美第奇（寻欢作乐）",
+      "en": "Catherine de Medici (Magnificence)",
+      "civ": "法国",
+      "avatar": "assets/avatars/catherine-magnificence.png"
+    },
+    {
+      "id": "catherine-black-queen",
+      "name": "凯瑟琳·德·美第奇（黑王后）",
+      "en": "Catherine de Medici (Black Queen)",
+      "civ": "法国",
+      "avatar": "assets/avatars/catherine-black-queen.png"
+    },
+    {
+      "id": "matthias-corvinus",
+      "name": "匈雅提·马加什",
+      "en": "Matthias Corvinus",
+      "civ": "匈牙利",
+      "avatar": "assets/avatars/matthias-corvinus.png"
+    },
+    {
+      "id": "hojo-tokimune",
+      "name": "北条时宗",
+      "en": "Hojo Tokimune",
+      "civ": "日本",
+      "avatar": "assets/avatars/hojo-tokimune.png"
+    },
+    {
+      "id": "gilgamesh",
+      "name": "吉尔伽美什",
+      "en": "Gilgamesh",
+      "civ": "苏美尔",
+      "avatar": "assets/avatars/gilgamesh.png"
+    },
+    {
+      "id": "harald-konge",
+      "name": "哈拉尔德·哈德拉达（北境王）",
+      "en": "Harald Hardrada (Konge)",
+      "civ": "挪威",
+      "avatar": "assets/avatars/harald-konge.png"
+    },
+    {
+      "id": "harald-varangian",
+      "name": "哈拉尔德·哈德拉达（瓦良格）",
+      "en": "Harald Hardrada (Varangian)",
+      "civ": "挪威",
+      "avatar": "assets/avatars/harald-varangian.png"
+    },
+    {
+      "id": "seondeok",
+      "name": "善德",
+      "en": "Seondeok",
+      "civ": "朝鲜",
+      "avatar": "assets/avatars/seondeok.png"
+    },
+    {
+      "id": "trajan",
+      "name": "图拉真",
+      "en": "Trajan",
+      "civ": "罗马",
+      "avatar": "assets/avatars/trajan.png"
+    },
+    {
+      "id": "tamar",
+      "name": "塔玛丽",
+      "en": "Tamar",
+      "civ": "格鲁吉亚",
+      "avatar": "assets/avatars/tamar.png"
+    },
+    {
+      "id": "mvemba",
+      "name": "姆本巴·恩津加",
+      "en": "Mvemba a Nzinga",
+      "civ": "刚果",
+      "avatar": "assets/avatars/mvemba.png"
+    },
+    {
+      "id": "wilfrid-laurier",
+      "name": "威尔弗里德·劳雷尔",
+      "en": "Wilfrid Laurier",
+      "civ": "加拿大",
+      "avatar": "assets/avatars/wilfrid-laurier.png"
+    },
+    {
+      "id": "wilhelmina",
+      "name": "威廉明娜",
+      "en": "Wilhelmina",
+      "civ": "荷兰",
+      "avatar": "assets/avatars/wilhelmina.png"
+    },
+    {
+      "id": "menelik-ii",
+      "name": "孟尼利克二世",
+      "en": "Menelik II",
+      "civ": "埃塞俄比亚",
+      "avatar": "assets/avatars/menelik-ii.png"
+    },
+    {
+      "id": "ambiorix",
+      "name": "安比奥里克斯",
+      "en": "Ambiorix",
+      "civ": "高卢",
+      "avatar": "assets/avatars/ambiorix.png"
+    },
+    {
+      "id": "julius-caesar",
+      "name": "尤里乌斯·凯撒",
+      "en": "Julius Caesar",
+      "civ": "罗马",
+      "avatar": "assets/avatars/julius-caesar.png"
+    },
+    {
+      "id": "cyrus",
+      "name": "居鲁士",
+      "en": "Cyrus",
+      "civ": "波斯",
+      "avatar": "assets/avatars/cyrus.png"
+    },
+    {
+      "id": "basil-ii",
+      "name": "巴兹尔二世",
+      "en": "Basil II",
+      "civ": "拜占庭",
+      "avatar": "assets/avatars/basil-ii.png"
+    },
+    {
+      "id": "pachacuti",
+      "name": "帕查库特克",
+      "en": "Pachacuti",
+      "civ": "印加",
+      "avatar": "assets/avatars/pachacuti.png"
+    },
+    {
+      "id": "kupe",
+      "name": "库佩",
+      "en": "Kupe",
+      "civ": "毛利",
+      "avatar": "assets/avatars/kupe.png"
+    },
+    {
+      "id": "poundmaker",
+      "name": "庞德梅克",
+      "en": "Poundmaker",
+      "civ": "克里",
+      "avatar": "assets/avatars/poundmaker.png"
+    },
+    {
+      "id": "frederick-barbarossa",
+      "name": "弗雷德里克·巴巴罗萨",
+      "en": "Frederick Barbarossa",
+      "civ": "德国",
+      "avatar": "assets/avatars/frederick-barbarossa.png"
+    },
+    {
+      "id": "peter",
+      "name": "彼得",
+      "en": "Peter",
+      "civ": "俄罗斯",
+      "avatar": "assets/avatars/peter.png"
+    },
+    {
+      "id": "tokugawa",
+      "name": "德川家康",
+      "en": "Tokugawa",
+      "civ": "日本",
+      "avatar": "assets/avatars/tokugawa.png"
+    },
+    {
+      "id": "kublai-china",
+      "name": "忽必烈（中国）",
+      "en": "Kublai Khan (China)",
+      "civ": "中国",
+      "avatar": "assets/avatars/kublai-china.png"
+    },
+    {
+      "id": "kublai-mongolia",
+      "name": "忽必烈（蒙古）",
+      "en": "Kublai Khan (Mongolia)",
+      "civ": "蒙古",
+      "avatar": "assets/avatars/kublai-mongolia.png"
+    },
+    {
+      "id": "nzinga-mbande",
+      "name": "恩津加·姆班德",
+      "en": "Nzinga Mbande",
+      "civ": "刚果",
+      "avatar": "assets/avatars/nzinga-mbande.png"
+    },
+    {
+      "id": "shaka",
+      "name": "恰卡",
+      "en": "Shaka",
+      "civ": "祖鲁",
+      "avatar": "assets/avatars/shaka.png"
+    },
+    {
+      "id": "gorgo",
+      "name": "戈尔戈",
+      "en": "Gorgo",
+      "civ": "希腊",
+      "avatar": "assets/avatars/gorgo.png"
+    },
+    {
+      "id": "genghis-khan",
+      "name": "成吉思汗",
+      "en": "Genghis Khan",
+      "civ": "蒙古",
+      "avatar": "assets/avatars/genghis-khan.png"
+    },
+    {
+      "id": "tomyris",
+      "name": "托米丽司",
+      "en": "Tomyris",
+      "civ": "斯基泰",
+      "avatar": "assets/avatars/tomyris.png"
+    },
+    {
+      "id": "ramses-ii",
+      "name": "拉美西斯二世",
+      "en": "Ramses II",
+      "civ": "埃及",
+      "avatar": "assets/avatars/ramses-ii.png"
+    },
+    {
+      "id": "chandragupta",
+      "name": "旃陀罗笈多",
+      "en": "Chandragupta",
+      "civ": "印度",
+      "avatar": "assets/avatars/chandragupta.png"
+    },
+    {
+      "id": "mansa-musa",
+      "name": "曼沙·穆萨",
+      "en": "Mansa Musa",
+      "civ": "马里",
+      "avatar": "assets/avatars/mansa-musa.png"
+    },
+    {
+      "id": "sundiata-keita",
+      "name": "松迪亚塔·凯塔",
+      "en": "Sundiata Keita",
+      "civ": "马里",
+      "avatar": "assets/avatars/sundiata-keita.png"
+    },
+    {
+      "id": "wu-zetian",
+      "name": "武则天",
+      "en": "Wu Zetian",
+      "civ": "中国",
+      "avatar": "assets/avatars/wu-zetian.png"
+    },
+    {
+      "id": "yongle",
+      "name": "永乐皇帝",
+      "en": "Yongle",
+      "civ": "中国",
+      "avatar": "assets/avatars/yongle.png"
+    },
+    {
+      "id": "hammurabi",
+      "name": "汉谟拉比",
+      "en": "Hammurabi",
+      "civ": "巴比伦",
+      "avatar": "assets/avatars/hammurabi.png"
+    },
+    {
+      "id": "teddy-rough-rider",
+      "name": "泰迪·罗斯福（莽骑兵）",
+      "en": "Teddy Roosevelt (Rough Rider)",
+      "civ": "美国",
+      "avatar": "assets/avatars/teddy-rough-rider.png"
+    },
+    {
+      "id": "teddy-bull-moose",
+      "name": "泰迪·罗斯福（进步党）",
+      "en": "Teddy Roosevelt (Bull Moose)",
+      "civ": "美国",
+      "avatar": "assets/avatars/teddy-bull-moose.png"
+    },
+    {
+      "id": "gitarja",
+      "name": "特丽布瓦娜",
+      "en": "Gitarja",
+      "civ": "印度尼西亚",
+      "avatar": "assets/avatars/gitarja.png"
+    },
+    {
+      "id": "dido",
+      "name": "狄多",
+      "en": "Dido",
+      "civ": "腓尼基",
+      "avatar": "assets/avatars/dido.png"
+    },
+    {
+      "id": "theodora",
+      "name": "狄奥多拉",
+      "en": "Theodora",
+      "civ": "拜占庭",
+      "avatar": "assets/avatars/theodora.png"
+    },
+    {
+      "id": "gandhi",
+      "name": "甘地",
+      "en": "Gandhi",
+      "civ": "印度",
+      "avatar": "assets/avatars/gandhi.png"
+    },
+    {
+      "id": "qin-unifier",
+      "name": "秦始皇（大一统）",
+      "en": "Qin Shi Huang (Unifier)",
+      "civ": "中国",
+      "avatar": "assets/avatars/qin-unifier.png"
+    },
+    {
+      "id": "qin-mandate",
+      "name": "秦始皇（天命者）",
+      "en": "Qin Shi Huang (Mandate of Heaven)",
+      "civ": "中国",
+      "avatar": "assets/avatars/qin-mandate.png"
+    },
+    {
+      "id": "john-curtin",
+      "name": "约翰·科廷",
+      "en": "John Curtin",
+      "civ": "澳大利亚",
+      "avatar": "assets/avatars/john-curtin.png"
+    },
+    {
+      "id": "nader-shah",
+      "name": "纳迪尔沙阿",
+      "en": "Nader Shah",
+      "civ": "波斯",
+      "avatar": "assets/avatars/nader-shah.png"
+    },
+    {
+      "id": "victoria-empire",
+      "name": "维多利亚（帝国时代）",
+      "en": "Victoria (Age of Empire)",
+      "civ": "英国",
+      "avatar": "assets/avatars/victoria-empire.png"
+    },
+    {
+      "id": "victoria-steam",
+      "name": "维多利亚（蒸汽时代）",
+      "en": "Victoria (Age of Steam)",
+      "civ": "英国",
+      "avatar": "assets/avatars/victoria-steam.png"
+    },
+    {
+      "id": "robert-the-bruce",
+      "name": "罗伯特一世",
+      "en": "Robert the Bruce",
+      "civ": "苏格兰",
+      "avatar": "assets/avatars/robert-the-bruce.png"
+    },
+    {
+      "id": "suleiman-magnificent",
+      "name": "苏莱曼一世（大帝）",
+      "en": "Suleiman (Muhteşem)",
+      "civ": "奥斯曼",
+      "avatar": "assets/avatars/suleiman-magnificent.png"
+    },
+    {
+      "id": "suleiman-kanuni",
+      "name": "苏莱曼一世（立法者）",
+      "en": "Suleiman (Kanuni)",
+      "civ": "奥斯曼",
+      "avatar": "assets/avatars/suleiman-kanuni.png"
+    },
+    {
+      "id": "joao-iii",
+      "name": "若昂三世",
+      "en": "João III",
+      "civ": "葡萄牙",
+      "avatar": "assets/avatars/joao-iii.png"
+    },
+    {
+      "id": "lautaro",
+      "name": "莱夫扎茹",
+      "en": "Lautaro",
+      "civ": "马普切",
+      "avatar": "assets/avatars/lautaro.png"
+    },
+    {
+      "id": "philip-ii",
+      "name": "菲利普二世",
+      "en": "Philip II",
+      "civ": "西班牙",
+      "avatar": "assets/avatars/philip-ii.png"
+    },
+    {
+      "id": "saladin-vizier",
+      "name": "萨拉丁（维齐尔）",
+      "en": "Saladin (Vizier)",
+      "civ": "阿拉伯",
+      "avatar": "assets/avatars/saladin-vizier.png"
+    },
+    {
+      "id": "saladin-sultan",
+      "name": "萨拉丁（苏丹）",
+      "en": "Saladin (Sultan)",
+      "civ": "阿拉伯",
+      "avatar": "assets/avatars/saladin-sultan.png"
+    },
+    {
+      "id": "montezuma",
+      "name": "蒙特祖玛",
+      "en": "Montezuma",
+      "civ": "阿兹特克",
+      "avatar": "assets/avatars/montezuma.png"
+    },
+    {
+      "id": "simon-bolivar",
+      "name": "西蒙·玻利瓦尔",
+      "en": "Simón Bolívar",
+      "civ": "大哥伦比亚",
+      "avatar": "assets/avatars/simon-bolivar.png"
+    },
+    {
+      "id": "ba-trieu",
+      "name": "赵夫人",
+      "en": "Bà Triệu",
+      "civ": "越南",
+      "avatar": "assets/avatars/ba-trieu.png"
+    },
+    {
+      "id": "ludwig-ii",
+      "name": "路德维希二世",
+      "en": "Ludwig II",
+      "civ": "德国",
+      "avatar": "assets/avatars/ludwig-ii.png"
+    },
+    {
+      "id": "jayavarman-vii",
+      "name": "阇耶跋摩七世",
+      "en": "Jayavarman VII",
+      "civ": "高棉",
+      "avatar": "assets/avatars/jayavarman-vii.png"
+    },
+    {
+      "id": "eleanor-france",
+      "name": "阿基坦的埃莉诺（法国）",
+      "en": "Eleanor of Aquitaine (France)",
+      "civ": "法国",
+      "avatar": "assets/avatars/eleanor-france.png"
+    },
+    {
+      "id": "eleanor-england",
+      "name": "阿基坦的埃莉诺（英国）",
+      "en": "Eleanor of Aquitaine (England)",
+      "civ": "英国",
+      "avatar": "assets/avatars/eleanor-england.png"
+    },
+    {
+      "id": "amanitore",
+      "name": "阿曼妮托尔",
+      "en": "Amanitore",
+      "civ": "努比亚",
+      "avatar": "assets/avatars/amanitore.png"
+    },
+    {
+      "id": "jadwiga",
+      "name": "雅德维加",
+      "en": "Jadwiga",
+      "civ": "波兰",
+      "avatar": "assets/avatars/jadwiga.png"
+    }
+  ]
+}
